@@ -1,2 +1,2 @@
 # .github
-organisational description
+Kilopost Logistics.
